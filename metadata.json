@@ -1,0 +1,6 @@
+{
+  "name": "TwoStrangers",
+  "description": "Connect instantly with a random stranger anywhere in the world for live text conversations, shared interests, and fresh perspectives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
